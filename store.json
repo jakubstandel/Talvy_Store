@@ -15,6 +15,14 @@
       "author": "Talvy OS",
       "color": "#8f419e",
       "script": "main.lua"
+    },
+    {
+      "id": "farbicky",
+      "name": "Farbicky",
+      "version": "1.0",
+      "author": "Talvy OS",
+      "color" : "#0FFF4B",
+      "script" : "main.lua"
     }
 
   ]
