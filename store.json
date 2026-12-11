@@ -9,7 +9,7 @@
       "script" : "main.lua"
     },
     {
-      "id": "test",
+      "id": "3dMaze",
       "name": "3D Maze",
       "version": "1.0",
       "author": "Talvy OS",
