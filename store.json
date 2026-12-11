@@ -1,28 +1,21 @@
 {
   "store": [
     {
-      "name": "Talvy Store",
-      "script": "talvyStore.lua",
-      "color": 63488,
-      "desc": "Obchod s aplikaciami",
-      "author": "Talvy",
-      "version": "2"
+      "id": "gravity",
+      "name": "Gravity",
+      "version": "0.1",
+      "author": "Talvy OS",
+      "color" : "#000000",
+      "script" : "main.lua"
     },
     {
-      "name": "test",
-      "script": "test.lua",
-      "color": 0,
-      "desc": "Testovacia app",
-      "author": "Talvy",
-      "version": "1"
-    },
-    {
-      "name": "ir remote",
-      "script": "irRemote.lua",
-      "color": 54093,
-      "desc": "Ir remote with your esp",
-      "author": "Talvy",
-      "version": "1"
+      "id": "test",
+      "name": "3D Maze",
+      "version": "1.0",
+      "author": "Talvy OS",
+      "color": "#8f419e",
+      "script": "main.lua"
     }
+
   ]
 }
