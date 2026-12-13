@@ -4,7 +4,7 @@
       "id": "gravity",
       "name": "Gravity",
       "version": "0.1",
-      "author": "Talvy OS",
+      "author": "Talvi OS",
       "color" : "#000000",
       "script" : "main.lua"
     },
@@ -12,7 +12,7 @@
       "id": "3dMaze",
       "name": "3D Maze",
       "version": "1.0",
-      "author": "Talvy OS",
+      "author": "Talvi OS",
       "color": "#8f419e",
       "script": "main.lua"
     },
@@ -20,7 +20,7 @@
       "id": "farbicky",
       "name": "Farbicky",
       "version": "1.0",
-      "author": "Talvy OS",
+      "author": "Talvi OS",
       "color" : "#0FFF4B",
       "script" : "main.lua"
     }
